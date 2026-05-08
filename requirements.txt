@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+openai
+scikit-learn
+scipy
+openpyxl
+xlsxwriter
+PyPDF2
+python-dotenv
